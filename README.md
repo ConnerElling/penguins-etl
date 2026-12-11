@@ -118,3 +118,10 @@ status if any test fails.
   (CC0). Data collected by Dr. Kristen Gorman and the Palmer Station LTER.
 - Libraries: pandas, pymongo, pytest.
 - Code: © 2026 Conner Elling, [MIT License](LICENSE).
+
+## Extra credit evidence
+
+- **GHCR image** `ghcr.io/connerelling/penguins-etl:1.0.0` (public): [package page](evidence/ghcr_package.png)
+- **Run from GHCR without building, and MongoDB load:** [terminal output](evidence/terminal_runs.png) shows the published image pulling and running, then a run with `--env-file .env` writing 5 documents
+- **MongoDB Atlas:** [the 5 documents in penguins_etl.species_island_summary](evidence/mongodb_atlas.png); credentials are read from environment variables (template in `.env.example`)
+- **Run metrics:** records read, rejected, and written, plus elapsed time, printed on every run (see Output above)
